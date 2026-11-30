@@ -2,12 +2,15 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.180",
-      "tag": "v1.0.180",
+      "version": "1.0.181",
+      "tag": "v1.0.181",
       "date": "2026-11-30",
       "min_from": "1.0.72",
-      "notes": "Console access: the network the server sits on can not be removed; the notify scripts try again when SQLite is locked.",
-      "manual_steps": []
+      "notes": "HTTPS with ASH's own certificate authority: create the CA, issue and renew the server certificate, download the CA, open TCP 9443 to the same networks as 9090.",
+      "manual_steps": [
+        "Restart ash-backend with no scheduled task running (update_from_tag does it). A new table (ui_access_ports) is created by itself.",
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

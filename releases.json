@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.174",
-      "tag": "v1.0.174",
+      "version": "1.0.175",
+      "tag": "v1.0.175",
       "date": "2026-11-29",
       "min_from": "1.0.72",
-      "notes": "Network status report: real-data fixes (grouped flow findings, address ranges, trend noise floor, all-ports appendix).",
+      "notes": "Stuck runs can be stopped; run log viewer no longer fails on a run without a log; Flow Insights columns balanced; retention notice.",
       "manual_steps": [
         "Restart ash-backend with no scheduled task running (update_from_tag does it)."
       ]

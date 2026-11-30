@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.165",
-      "tag": "v1.0.165",
-      "date": "2026-11-28",
+      "version": "1.0.173",
+      "tag": "v1.0.173",
+      "date": "2026-11-29",
       "min_from": "1.0.72",
-      "notes": "About ASH shows the real 3AV logo; sidebar shows only the client's name in a larger type; public manifest generator for the update notice.",
+      "notes": "Network status report: chapter 6 Traffic behaviour and security (flows + security modules).",
       "manual_steps": [
         "Restart ash-backend with no scheduled task running (update_from_tag does it)."
       ]

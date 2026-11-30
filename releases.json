@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.176",
-      "tag": "v1.0.176",
+      "version": "1.0.177",
+      "tag": "v1.0.177",
       "date": "2026-11-30",
       "min_from": "1.0.72",
-      "notes": "Flow Insights: the quiet-hours and internet lists sit in equal cards beside three new traffic-shape cards; Capacity table uses the standard type sizes.",
+      "notes": "Flow Insights: the three new traffic-shape cards continue the left stack so both columns end at a similar height.",
       "manual_steps": []
     }
   ]

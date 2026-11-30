@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.178",
-      "tag": "v1.0.178",
+      "version": "1.0.179",
+      "tag": "v1.0.179",
       "date": "2026-11-30",
       "min_from": "1.0.72",
-      "notes": "Flow Insights: the traffic-shape cards are split between the two columns so both end at nearly the same height.",
-      "manual_steps": []
+      "notes": "Administration, Firewall, Console access (9090): manage which networks may open the console from the front end, with lock-out guards.",
+      "manual_steps": [
+        "Restart ash-backend with no scheduled task running (update_from_tag does it). A new table (ui_access_sources) is created by itself."
+      ]
     }
   ]
 }

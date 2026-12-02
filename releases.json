@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.192",
-      "tag": "v1.0.192",
+      "version": "1.0.193",
+      "tag": "v1.0.193",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Licensing reads the AP licence capacity from the Aruba controller over SNMPv3 (read-only, no licence keys).",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "The menu search finds the System Tools pages (Licensing, Host overview, Sites & windows ...), not only their settings.",
+      "manual_steps": []
     }
   ]
 }

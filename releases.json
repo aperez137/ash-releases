@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.191",
-      "tag": "v1.0.191",
+      "version": "1.0.192",
+      "tag": "v1.0.192",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Licensing: the access point rows name their vendor (Aruba) and source (Central or controller) instead of 'Not stated'.",
-      "manual_steps": []
+      "notes": "Licensing reads the AP licence capacity from the Aruba controller over SNMPv3 (read-only, no licence keys).",
+      "manual_steps": [
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

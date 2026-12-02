@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.193",
-      "tag": "v1.0.193",
+      "version": "1.0.194",
+      "tag": "v1.0.194",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "The menu search finds the System Tools pages (Licensing, Host overview, Sites & windows ...), not only their settings.",
+      "notes": "IT Manager role: sweep test over every route, summary corrected; base kit for new client installs.",
       "manual_steps": []
     }
   ]

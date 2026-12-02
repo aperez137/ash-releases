@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.185",
-      "tag": "v1.0.185",
+      "version": "1.0.186",
+      "tag": "v1.0.186",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "AP Boot Loop and AP Unlicensed alerts; a Who column in Configuration Management > Changes plus a Config Changed alert; Server Firewall groups a port held in several rules into one row.",
+      "notes": "Firewall ARP moves to a tab of Security > Firewall Events and is grouped by interface; when the UTM API gives no ARP the table is read over SNMPv3 (IP-MIB).",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

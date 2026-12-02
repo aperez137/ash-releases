@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.189",
-      "tag": "v1.0.189",
+      "version": "1.0.190",
+      "tag": "v1.0.190",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "The top-bar update notice no longer says an update is available once that version is installed.",
+      "notes": "The menu search (Where is...?) finds pages from loose or partial words and Enter opens the best match; ARP/UTM synonyms added.",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.188",
-      "tag": "v1.0.188",
+      "version": "1.0.189",
+      "tag": "v1.0.189",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Firewall ARP over SNMPv3 now says WHY it failed (no response vs identity rejected vs tool).",
+      "notes": "The top-bar update notice no longer says an update is available once that version is installed.",
       "manual_steps": []
     }
   ]

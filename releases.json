@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.186",
-      "tag": "v1.0.186",
+      "version": "1.0.187",
+      "tag": "v1.0.187",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Firewall ARP moves to a tab of Security > Firewall Events and is grouped by interface; when the UTM API gives no ARP the table is read over SNMPv3 (IP-MIB).",
+      "notes": "New Licensing view: ASH's own licence (tier, expiry, devices and sites used) and every vendor licence in one table with the source of each number.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

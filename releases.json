@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.187",
-      "tag": "v1.0.187",
+      "version": "1.0.188",
+      "tag": "v1.0.188",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "New Licensing view: ASH's own licence (tier, expiry, devices and sites used) and every vendor licence in one table with the source of each number.",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "Firewall ARP over SNMPv3 now says WHY it failed (no response vs identity rejected vs tool).",
+      "manual_steps": []
     }
   ]
 }

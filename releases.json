@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.200",
-      "tag": "v1.0.200",
+      "version": "1.0.201",
+      "tag": "v1.0.201",
       "date": "2026-12-03",
       "min_from": "1.0.72",
-      "notes": "NetBox page and NetBox Identity / Ghost Cleanup buttons only for unrestricted staff accounts; SSH monitor accepts known_sources (e.g.",
-      "manual_steps": []
+      "notes": "New switch (zero touch): from a management IP, ASH finds the closest inventory switch of the same family as template, shows the difference and commands, and applies after approval and a typed…",
+      "manual_steps": [
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

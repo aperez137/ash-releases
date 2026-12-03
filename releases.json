@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.199",
-      "tag": "v1.0.199",
-      "date": "2026-12-02",
+      "version": "1.0.200",
+      "tag": "v1.0.200",
+      "date": "2026-12-03",
       "min_from": "1.0.72",
-      "notes": "Collector supervisor: no false alarm on working-hours schedules; optional bounded retry with backoff gated by protected windows and load caps (off by default).",
+      "notes": "NetBox page and NetBox Identity / Ghost Cleanup buttons only for unrestricted staff accounts; SSH monitor accepts known_sources (e.g.",
       "manual_steps": []
     }
   ]

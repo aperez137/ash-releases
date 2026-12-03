@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.202",
-      "tag": "v1.0.202",
+      "version": "1.0.203",
+      "tag": "v1.0.203",
       "date": "2026-12-03",
       "min_from": "1.0.72",
-      "notes": "DHCP Live: role and VLAN dropdown filters, a Network block in the scope detail, NetBox button for unrestricted staff only.",
-      "manual_steps": []
+      "notes": "Flow exporter watch (silent sFlow switches alert); docs: new-client VM runbook and disk/sFlow plan.",
+      "manual_steps": [
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

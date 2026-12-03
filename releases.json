@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.201",
-      "tag": "v1.0.201",
+      "version": "1.0.202",
+      "tag": "v1.0.202",
       "date": "2026-12-03",
       "min_from": "1.0.72",
-      "notes": "New switch (zero touch): from a management IP, ASH finds the closest inventory switch of the same family as template, shows the difference and commands, and applies after approval and a typed…",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "DHCP Live: role and VLAN dropdown filters, a Network block in the scope detail, NetBox button for unrestricted staff only.",
+      "manual_steps": []
     }
   ]
 }

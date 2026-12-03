@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.198",
-      "tag": "v1.0.198",
+      "version": "1.0.199",
+      "tag": "v1.0.199",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Device Inventory reads AP liveness from the fresh ash_ap_up metric (the correlator file is daily); new observe-only collector supervisor flags collectors whose data is older than their own schedule…",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "Collector supervisor: no false alarm on working-hours schedules; optional bounded retry with backoff gated by protected windows and load caps (off by default).",
+      "manual_steps": []
     }
   ]
 }

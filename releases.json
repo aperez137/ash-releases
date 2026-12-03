@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.195",
-      "tag": "v1.0.195",
+      "version": "1.0.196",
+      "tag": "v1.0.196",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "Server Firewall: new section 'Ports actually listening' (what the server really listens on, crossed with the nftables input chain and the Docker chain), service names and management-network labels on…",
+      "notes": "SSH from outside the management networks is recorded (source address, same access log and retention as sign-ins) and alerted; dashboard attention items; Access Control > Connections tab with scatter…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

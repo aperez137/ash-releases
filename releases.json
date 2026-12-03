@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.194",
-      "tag": "v1.0.194",
+      "version": "1.0.195",
+      "tag": "v1.0.195",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "IT Manager role: sweep test over every route, summary corrected; base kit for new client installs.",
-      "manual_steps": []
+      "notes": "Server Firewall: new section 'Ports actually listening' (what the server really listens on, crossed with the nftables input chain and the Docker chain), service names and management-network labels on…",
+      "manual_steps": [
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

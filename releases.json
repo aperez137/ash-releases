@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.196",
-      "tag": "v1.0.196",
+      "version": "1.0.197",
+      "tag": "v1.0.197",
       "date": "2026-12-02",
       "min_from": "1.0.72",
-      "notes": "SSH from outside the management networks is recorded (source address, same access log and retention as sign-ins) and alerted; dashboard attention items; Access Control > Connections tab with scatter…",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "Firewall ARP by interface is also a page of the IPAM menu (VIEW_IPAM), same panel and data as Monitoring > Security > Firewall ARP.",
+      "manual_steps": []
     }
   ]
 }

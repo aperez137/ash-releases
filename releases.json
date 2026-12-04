@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.205",
-      "tag": "v1.0.205",
+      "version": "1.0.206",
+      "tag": "v1.0.206",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Sidebar finder indexes the whole menu and the Configuration sections (Connectors and APIs, Aruba Central ...); IPAM Live and DHCP Live first column styled like Device Inventory Name.",
+      "notes": "ROOT-password confirmation dialogs modernized (CSS only); Donut chart shows the hovered slice in its centre and can show percentages.",
       "manual_steps": []
     }
   ]

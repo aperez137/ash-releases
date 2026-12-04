@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.212",
-      "tag": "v1.0.212",
+      "version": "1.0.213",
+      "tag": "v1.0.213",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Licensing shows the GreenLake workspace subscriptions (licensed, in use, soonest end) as rows with source Read from GreenLake.",
+      "notes": "Licensing: the Aruba Central SOUTH AP row takes its licensed count from the GreenLake workspace (only when one site uses Central).",
       "manual_steps": []
     }
   ]

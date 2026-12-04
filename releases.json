@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.206",
-      "tag": "v1.0.206",
+      "version": "1.0.207",
+      "tag": "v1.0.207",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "ROOT-password confirmation dialogs modernized (CSS only); Donut chart shows the hovered slice in its centre and can show percentages.",
+      "notes": "GreenLake subscriptions reader (read only, script plus guide; not scheduled, not in the UI yet).",
       "manual_steps": []
     }
   ]

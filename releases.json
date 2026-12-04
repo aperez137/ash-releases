@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.215",
-      "tag": "v1.0.215",
+      "version": "1.0.216",
+      "tag": "v1.0.216",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Firewall ARP: device and vendor, security-context pills, worth-a-look filter and Host 360 per row.",
+      "notes": "Runs no longer end marked failed after a database lock; one UTM failing no longer stops the ARP read; class-hours exceptions can be set from Automation > Schedules.",
       "manual_steps": []
     }
   ]

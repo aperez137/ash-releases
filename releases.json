@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.204",
-      "tag": "v1.0.204",
+      "version": "1.0.205",
+      "tag": "v1.0.205",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Collector supervisor: fix for a TypeError at the top of the hour (finish time read as a value in the same query), with regression tests.",
+      "notes": "Sidebar finder indexes the whole menu and the Configuration sections (Connectors and APIs, Aruba Central ...); IPAM Live and DHCP Live first column styled like Device Inventory Name.",
       "manual_steps": []
     }
   ]

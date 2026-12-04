@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.203",
-      "tag": "v1.0.203",
-      "date": "2026-12-03",
+      "version": "1.0.204",
+      "tag": "v1.0.204",
+      "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Flow exporter watch (silent sFlow switches alert); docs: new-client VM runbook and disk/sFlow plan.",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "Collector supervisor: fix for a TypeError at the top of the hour (finish time read as a value in the same query), with regression tests.",
+      "manual_steps": []
     }
   ]
 }

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.209",
-      "tag": "v1.0.209",
+      "version": "1.0.210",
+      "tag": "v1.0.210",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "HPE GreenLake licences panel in Administration > Configuration (write-only credentials, test access, read now, subscriptions table); no values built in.",
+      "notes": "GreenLake read: small pages (the API answered HTTP 400 to a 2000 page) and the reason HPE gives is shown.",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.207",
-      "tag": "v1.0.207",
+      "version": "1.0.208",
+      "tag": "v1.0.208",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "GreenLake subscriptions reader (read only, script plus guide; not scheduled, not in the UI yet).",
+      "notes": "GreenLake reader takes the workspace Issuer URL from GLP_TOKEN_URL (https, HPE hosts only).",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.213",
-      "tag": "v1.0.213",
+      "version": "1.0.214",
+      "tag": "v1.0.214",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Licensing: the Aruba Central SOUTH AP row takes its licensed count from the GreenLake workspace (only when one site uses Central).",
+      "notes": "Sidebar finder results no longer overlap (rows grow with their text).",
       "manual_steps": []
     }
   ]

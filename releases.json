@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.211",
-      "tag": "v1.0.211",
+      "version": "1.0.212",
+      "tag": "v1.0.212",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "GreenLake table shows real fields (type, key tail, in use/free per kind) and hides expired subscriptions.",
+      "notes": "Licensing shows the GreenLake workspace subscriptions (licensed, in use, soonest end) as rows with source Read from GreenLake.",
       "manual_steps": []
     }
   ]

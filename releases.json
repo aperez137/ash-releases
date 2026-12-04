@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.217",
-      "tag": "v1.0.217",
+      "version": "1.0.218",
+      "tag": "v1.0.218",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "New switch (zero touch) copies the ports of the similar switch; only the hostname and a VLAN table change.",
+      "notes": "New switch (zero touch) can register the verified switch in NetBox (device, mgmt IP, primary IPv4) with preview and typed confirmation; the fleet follows NetBox.",
       "manual_steps": []
     }
   ]

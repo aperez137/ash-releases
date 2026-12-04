@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.210",
-      "tag": "v1.0.210",
+      "version": "1.0.211",
+      "tag": "v1.0.211",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "GreenLake read: small pages (the API answered HTTP 400 to a 2000 page) and the reason HPE gives is shown.",
+      "notes": "GreenLake table shows real fields (type, key tail, in use/free per kind) and hides expired subscriptions.",
       "manual_steps": []
     }
   ]

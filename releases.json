@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.214",
-      "tag": "v1.0.214",
+      "version": "1.0.215",
+      "tag": "v1.0.215",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "Sidebar finder results no longer overlap (rows grow with their text).",
+      "notes": "Firewall ARP: device and vendor, security-context pills, worth-a-look filter and Host 360 per row.",
       "manual_steps": []
     }
   ]

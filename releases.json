@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.208",
-      "tag": "v1.0.208",
+      "version": "1.0.209",
+      "tag": "v1.0.209",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "GreenLake reader takes the workspace Issuer URL from GLP_TOKEN_URL (https, HPE hosts only).",
+      "notes": "HPE GreenLake licences panel in Administration > Configuration (write-only credentials, test access, read now, subscriptions table); no values built in.",
       "manual_steps": []
     }
   ]

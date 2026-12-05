@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.227",
-      "tag": "v1.0.227",
+      "version": "1.0.228",
+      "tag": "v1.0.228",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "Registering an existing switch accepts names that start with a digit (6300-AP3); names written to switches stay strict.",
+      "notes": "New-switch apply can register the verified switch in NetBox (check, off by default); the release gate refuses instance data and literal secrets in the repo.",
       "manual_steps": []
     }
   ]

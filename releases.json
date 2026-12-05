@@ -2,12 +2,14 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.229",
-      "tag": "v1.0.229",
+      "version": "1.0.230",
+      "tag": "v1.0.230",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "AOS-S new switch by DHCP: bootstrap without address, static management address fixed and verified, DHCP reservation released only after that.",
-      "manual_steps": []
+      "notes": "DHCP reservation release fixed for Windows (scope + client id), JEA role and instructions corrected, finder finds DHCP for onboarding.",
+      "manual_steps": [
+        "Read the release notes of this version before installing."
+      ]
     }
   ]
 }

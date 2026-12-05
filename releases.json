@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.223",
-      "tag": "v1.0.223",
+      "version": "1.0.224",
+      "tag": "v1.0.224",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "ArubaOS-Switch zero touch: answers y/n questions of a factory switch; bootstrap form with prefix and gateway.",
+      "notes": "Read-only NetBox lookup by IP, name or serial, with the fleet-membership reasons.",
       "manual_steps": []
     }
   ]

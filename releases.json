@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.222",
-      "tag": "v1.0.222",
-      "date": "2026-12-04",
+      "version": "1.0.223",
+      "tag": "v1.0.223",
+      "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "ArubaOS-Switch zero touch: hostname last and sent without waiting for the changed prompt.",
+      "notes": "ArubaOS-Switch zero touch: answers y/n questions of a factory switch; bootstrap form with prefix and gateway.",
       "manual_steps": []
     }
   ]

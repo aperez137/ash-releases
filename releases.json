@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.225",
-      "tag": "v1.0.225",
+      "version": "1.0.226",
+      "tag": "v1.0.226",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "Register an already configured switch from its discovery; registration follows the template's mgmt0 and /32 convention.",
+      "notes": "DHCP for onboarding: scope/VLAN/static block per purpose set in the web, reserve and release a MAC, one-address scope, own JEA writer with generated role files.",
       "manual_steps": []
     }
   ]

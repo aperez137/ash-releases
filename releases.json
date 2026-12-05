@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.220",
-      "tag": "v1.0.220",
+      "version": "1.0.221",
+      "tag": "v1.0.221",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "ArubaOS-Switch zero touch: port count includes SFP+ slots without a module.",
+      "notes": "ArubaOS-Switch zero touch: snmpv3 lines never copied; trunk created first.",
       "manual_steps": []
     }
   ]

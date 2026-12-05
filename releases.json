@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.219",
-      "tag": "v1.0.219",
+      "version": "1.0.220",
+      "tag": "v1.0.220",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "New switch (zero touch) supports ArubaOS-Switch: VLAN copy from a template, protected management port, save only after verifying.",
+      "notes": "ArubaOS-Switch zero touch: port count includes SFP+ slots without a module.",
       "manual_steps": []
     }
   ]

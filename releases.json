@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.221",
-      "tag": "v1.0.221",
+      "version": "1.0.222",
+      "tag": "v1.0.222",
       "date": "2026-12-04",
       "min_from": "1.0.72",
-      "notes": "ArubaOS-Switch zero touch: snmpv3 lines never copied; trunk created first.",
+      "notes": "ArubaOS-Switch zero touch: hostname last and sent without waiting for the changed prompt.",
       "manual_steps": []
     }
   ]

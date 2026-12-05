@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.226",
-      "tag": "v1.0.226",
+      "version": "1.0.227",
+      "tag": "v1.0.227",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "DHCP for onboarding: scope/VLAN/static block per purpose set in the web, reserve and release a MAC, one-address scope, own JEA writer with generated role files.",
+      "notes": "Registering an existing switch accepts names that start with a digit (6300-AP3); names written to switches stay strict.",
       "manual_steps": []
     }
   ]

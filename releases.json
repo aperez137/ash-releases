@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.228",
-      "tag": "v1.0.228",
+      "version": "1.0.229",
+      "tag": "v1.0.229",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "New-switch apply can register the verified switch in NetBox (check, off by default); the release gate refuses instance data and literal secrets in the repo.",
+      "notes": "AOS-S new switch by DHCP: bootstrap without address, static management address fixed and verified, DHCP reservation released only after that.",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.224",
-      "tag": "v1.0.224",
+      "version": "1.0.225",
+      "tag": "v1.0.225",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "Read-only NetBox lookup by IP, name or serial, with the fleet-membership reasons.",
+      "notes": "Register an already configured switch from its discovery; registration follows the template's mgmt0 and /32 convention.",
       "manual_steps": []
     }
   ]

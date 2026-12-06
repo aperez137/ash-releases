@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.246",
-      "tag": "v1.0.246",
+      "version": "1.0.247",
+      "tag": "v1.0.247",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "New switch history in two panels (list + code viewer as in Monitoring); Public Shares redesigned with figures, sortable table, selection and bulk revoke.",
+      "notes": "New switch header with real onboarding figures; donuts in Public Shares and Server Firewall; firewall rules in the common sortable/filterable table.",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.233",
-      "tag": "v1.0.233",
+      "version": "1.0.234",
+      "tag": "v1.0.234",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "DHCP writes are verified: a change the server refuses (e.g.",
+      "notes": "New switch and DHCP for onboarding use the full page width in the DHCP Connector layout: header with ring and card, key figures row, 12-column sections.",
       "manual_steps": []
     }
   ]

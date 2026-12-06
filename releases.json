@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.236",
-      "tag": "v1.0.236",
+      "version": "1.0.237",
+      "tag": "v1.0.237",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "New switch and DHCP for onboarding as master-detail: list/steps on the left, a sticky detail panel on the right (scope detail; switch and progress).",
+      "notes": "System Tools: breadcrumb and pill navigation on top (replaces the vertical menu and the old tab rows).",
       "manual_steps": []
     }
   ]

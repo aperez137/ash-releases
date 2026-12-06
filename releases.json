@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.247",
-      "tag": "v1.0.247",
+      "version": "1.0.248",
+      "tag": "v1.0.248",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "New switch header with real onboarding figures; donuts in Public Shares and Server Firewall; firewall rules in the common sortable/filterable table.",
+      "notes": "Connectors and APIs: health donut, sortable table and detail pane (no empty screen); Device Credentials sortable columns; Server Firewall card without gap.",
       "manual_steps": []
     }
   ]

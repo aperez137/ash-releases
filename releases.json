@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.252",
-      "tag": "v1.0.252",
+      "version": "1.0.253",
+      "tag": "v1.0.253",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Pages no longer jump when you change tab (reserved scrollbar, fixed height of the code viewer, one-line description, minimum page height); Notifications > Alerts as a compact rules table with an…",
+      "notes": "Alerts opens on the first active rule (matches the table order); Configuration drops the repeated Platform Identity label.",
       "manual_steps": []
     }
   ]

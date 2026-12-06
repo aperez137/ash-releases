@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.261",
-      "tag": "v1.0.261",
+      "version": "1.0.262",
+      "tag": "v1.0.262",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Monitoring setup overview cards two per row.",
+      "notes": "New switch (AOS-S): a hand-edited command list must keep the hostname line last, so a late command can no longer lose the session after the prompt changes.",
       "manual_steps": []
     }
   ]

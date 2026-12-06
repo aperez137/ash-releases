@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.249",
-      "tag": "v1.0.249",
+      "version": "1.0.250",
+      "tag": "v1.0.250",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Notifications overview: delivery-health donut, figures and a sortable recipients table that shows which channel fails.",
+      "notes": "Administration in one language: Backup and Recovery hero, change requests / vendor packs / change types on the common table, donuts on Credentials, Agents, Services, compact tables everywhere…",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.251",
-      "tag": "v1.0.251",
+      "version": "1.0.252",
+      "tag": "v1.0.252",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Every System Tools settings page (Time, Loki, Sessions, Sites, Integrations, Scope, Alerts, Monitoring) with a donut, figures and two-column sections; Zabbix sync donut; Device scope donut; Backup…",
+      "notes": "Pages no longer jump when you change tab (reserved scrollbar, fixed height of the code viewer, one-line description, minimum page height); Notifications > Alerts as a compact rules table with an…",
       "manual_steps": []
     }
   ]

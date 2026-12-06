@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.254",
-      "tag": "v1.0.254",
+      "version": "1.0.255",
+      "tag": "v1.0.255",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "DHCP panel of New switch: the scope list scrolls inside its card and the detail column stays in view, no empty void.",
+      "notes": "Connectors figures match the donut; Public shares counts only serving links; Backup band always present (no late pop-in).",
       "manual_steps": []
     }
   ]

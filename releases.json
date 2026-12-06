@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.257",
-      "tag": "v1.0.257",
+      "version": "1.0.258",
+      "tag": "v1.0.258",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "System Tools: settings pages pack their cards without voids, Device scope donut fixed, Zabbix sync cards fill the width.",
+      "notes": "System Tools > Agents: agents and the tools they need in the common table language (sort, search, filter, CSV), retire/activate kept.",
       "manual_steps": []
     }
   ]

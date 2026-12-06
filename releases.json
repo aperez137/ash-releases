@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.253",
-      "tag": "v1.0.253",
+      "version": "1.0.254",
+      "tag": "v1.0.254",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Alerts opens on the first active rule (matches the table order); Configuration drops the repeated Platform Identity label.",
+      "notes": "DHCP panel of New switch: the scope list scrolls inside its card and the detail column stays in view, no empty void.",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.258",
-      "tag": "v1.0.258",
+      "version": "1.0.259",
+      "tag": "v1.0.259",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "System Tools > Agents: agents and the tools they need in the common table language (sort, search, filter, CSV), retire/activate kept.",
+      "notes": "Needs attention rows: action buttons (Register..., Retry) no longer cut off.",
       "manual_steps": []
     }
   ]

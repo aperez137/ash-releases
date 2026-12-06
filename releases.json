@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.245",
-      "tag": "v1.0.245",
+      "version": "1.0.246",
+      "tag": "v1.0.246",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "New switch: blue banner removed, final code of every change readable from the history (vertical, line numbers), commands editable with validation before launch.",
+      "notes": "New switch history in two panels (list + code viewer as in Monitoring); Public Shares redesigned with figures, sortable table, selection and bulk revoke.",
       "manual_steps": []
     }
   ]

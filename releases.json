@@ -2,14 +2,12 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.231",
-      "tag": "v1.0.231",
+      "version": "1.0.232",
+      "tag": "v1.0.232",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "DHCP writer JEA role generated in a format Windows accepts (plain reads, restricted writes); new writer setup guide with troubleshooting.",
-      "manual_steps": [
-        "Read the release notes of this version before installing."
-      ]
+      "notes": "DHCP for onboarding redesigned as four vertical steps (connection, what the server has, what each scope is for, change); read-only scope browser; scope preview wording fixed.",
+      "manual_steps": []
     }
   ]
 }

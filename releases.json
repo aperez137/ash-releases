@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.244",
-      "tag": "v1.0.244",
+      "version": "1.0.245",
+      "tag": "v1.0.245",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "History tables (switches, access points) with sort, search, filters, select, remove/restore, CSV; New switch left column without gap.",
+      "notes": "New switch: blue banner removed, final code of every change readable from the history (vertical, line numbers), commands editable with validation before launch.",
       "manual_steps": []
     }
   ]

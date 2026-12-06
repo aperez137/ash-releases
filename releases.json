@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.237",
-      "tag": "v1.0.237",
+      "version": "1.0.238",
+      "tag": "v1.0.238",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "System Tools: breadcrumb and pill navigation on top (replaces the vertical menu and the old tab rows).",
+      "notes": "New switch: legible diff, result confirmation, AOS-S keeps DHCP address; System Tools nav unified.",
       "manual_steps": []
     }
   ]

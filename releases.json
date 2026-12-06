@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.248",
-      "tag": "v1.0.248",
+      "version": "1.0.249",
+      "tag": "v1.0.249",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Connectors and APIs: health donut, sortable table and detail pane (no empty screen); Device Credentials sortable columns; Server Firewall card without gap.",
+      "notes": "Notifications overview: delivery-health donut, figures and a sortable recipients table that shows which channel fails.",
       "manual_steps": []
     }
   ]

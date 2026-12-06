@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.260",
-      "tag": "v1.0.260",
+      "version": "1.0.261",
+      "tag": "v1.0.261",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Last legacy tables in the common table language (change detail devices and audit trail, health paths and containers); minor alignment fixes.",
+      "notes": "Monitoring setup overview cards two per row.",
       "manual_steps": []
     }
   ]

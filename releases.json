@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.250",
-      "tag": "v1.0.250",
+      "version": "1.0.251",
+      "tag": "v1.0.251",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Administration in one language: Backup and Recovery hero, change requests / vendor packs / change types on the common table, donuts on Credentials, Agents, Services, compact tables everywhere…",
+      "notes": "Every System Tools settings page (Time, Loki, Sessions, Sites, Integrations, Scope, Alerts, Monitoring) with a donut, figures and two-column sections; Zabbix sync donut; Device scope donut; Backup…",
       "manual_steps": []
     }
   ]

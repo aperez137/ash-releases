@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.242",
-      "tag": "v1.0.242",
+      "version": "1.0.243",
+      "tag": "v1.0.243",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Fix: System Tools crashed with 'rtab is not defined' (1.0.241).",
+      "notes": "Access points page without empty gaps; finder opens a page at its top.",
       "manual_steps": []
     }
   ]

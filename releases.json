@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.235",
-      "tag": "v1.0.235",
+      "version": "1.0.236",
+      "tag": "v1.0.236",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "System Tools navigation is now a vertical menu on the left (sections and pages); New switch progress panel sits beside step 1.",
+      "notes": "New switch and DHCP for onboarding as master-detail: list/steps on the left, a sticky detail panel on the right (scope detail; switch and progress).",
       "manual_steps": []
     }
   ]

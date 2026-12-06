@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.259",
-      "tag": "v1.0.259",
+      "version": "1.0.260",
+      "tag": "v1.0.260",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Needs attention rows: action buttons (Register..., Retry) no longer cut off.",
+      "notes": "Last legacy tables in the common table language (change detail devices and audit trail, health paths and containers); minor alignment fixes.",
       "manual_steps": []
     }
   ]

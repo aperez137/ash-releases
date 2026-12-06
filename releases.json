@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.240",
-      "tag": "v1.0.240",
+      "version": "1.0.241",
+      "tag": "v1.0.241",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Finder opens System Tools pages (it did nothing before); DHCP for onboarding detail never empty.",
+      "notes": "System Tools: Access points is a page next to New switch (no inner button row); switch history under New switch.",
       "manual_steps": []
     }
   ]

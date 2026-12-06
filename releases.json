@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.238",
-      "tag": "v1.0.238",
-      "date": "2026-12-05",
+      "version": "1.0.239",
+      "tag": "v1.0.239",
+      "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "New switch: legible diff, result confirmation, AOS-S keeps DHCP address; System Tools nav unified.",
+      "notes": "New switch History tab, one blue segmented control style, Administration layout fixes; see docs/reports/RELEASE_NOTES.md.",
       "manual_steps": []
     }
   ]

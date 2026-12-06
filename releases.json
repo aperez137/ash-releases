@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.255",
-      "tag": "v1.0.255",
+      "version": "1.0.256",
+      "tag": "v1.0.256",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "Connectors figures match the donut; Public shares counts only serving links; Backup band always present (no late pop-in).",
+      "notes": "System Tools > Playbooks and AI models in the common table language (sort, search, filter, CSV), AI models with donut and side-by-side tables.",
       "manual_steps": []
     }
   ]

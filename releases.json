@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.234",
-      "tag": "v1.0.234",
+      "version": "1.0.235",
+      "tag": "v1.0.235",
       "date": "2026-12-05",
       "min_from": "1.0.72",
-      "notes": "New switch and DHCP for onboarding use the full page width in the DHCP Connector layout: header with ring and card, key figures row, 12-column sections.",
+      "notes": "System Tools navigation is now a vertical menu on the left (sections and pages); New switch progress panel sits beside step 1.",
       "manual_steps": []
     }
   ]

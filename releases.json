@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.241",
-      "tag": "v1.0.241",
+      "version": "1.0.242",
+      "tag": "v1.0.242",
       "date": "2026-12-06",
       "min_from": "1.0.72",
-      "notes": "System Tools: Access points is a page next to New switch (no inner button row); switch history under New switch.",
+      "notes": "Fix: System Tools crashed with 'rtab is not defined' (1.0.241).",
       "manual_steps": []
     }
   ]

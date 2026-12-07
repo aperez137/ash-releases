@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.267",
-      "tag": "v1.0.267",
+      "version": "1.0.268",
+      "tag": "v1.0.268",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "UTM configuration backup: secret-bearing lines are written with a different value on every read, so they no longer count as a change between copies (counted and reported apart).",
+      "notes": "UTM configuration backup: clock lines and smtp/pop pass keys count as per-read churn; new --explain mode shows the shape (no values) of the lines that still differ between the two newest copies.",
       "manual_steps": []
     }
   ]

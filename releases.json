@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.266",
-      "tag": "v1.0.266",
+      "version": "1.0.267",
+      "tag": "v1.0.267",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "New read-only tool scripts/utm_config_backup.py: backs up a SonicWall UTM's CLI configuration over SSH to a private folder (0700/0600), skips the site's protected window, keeps 15 days (newest 3…",
+      "notes": "UTM configuration backup: secret-bearing lines are written with a different value on every read, so they no longer count as a change between copies (counted and reported apart).",
       "manual_steps": []
     }
   ]

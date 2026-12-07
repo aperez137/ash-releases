@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.262",
-      "tag": "v1.0.262",
-      "date": "2026-12-06",
+      "version": "1.0.264",
+      "tag": "v1.0.264",
+      "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "New switch (AOS-S): a hand-edited command list must keep the hostname line last, so a late command can no longer lose the session after the prompt changes.",
+      "notes": "SSH probe for the UTM configuration: shows how many bytes each step returned and, with --show-error, the short reply of a refused step (never a big reply, never the configuration).",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.265",
-      "tag": "v1.0.265",
+      "version": "1.0.266",
+      "tag": "v1.0.266",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "UTM SSH probe: the SonicWall CLI asks for the account password inside the SSH session; the probe now answers that prompt once with the account's own secret (no retry, nothing printed).",
+      "notes": "New read-only tool scripts/utm_config_backup.py: backs up a SonicWall UTM's CLI configuration over SSH to a private folder (0700/0600), skips the site's protected window, keeps 15 days (newest 3…",
       "manual_steps": []
     }
   ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.275",
-      "tag": "v1.0.275",
-      "date": "2026-12-07",
+      "version": "1.0.276",
+      "tag": "v1.0.276",
+      "date": "2026-12-08",
       "min_from": "1.0.72",
-      "notes": "Configuration Backups: lists the NetBox devices that are not in the backups with the reason and the fix (the summary no longer says 'All backed up' when one is missing); the detail pane gives the…",
+      "notes": "Configuration Backups: the device detail is organised in tabs (Config, Diff, History, ASH changes) with a version selector so the configuration takes all the height; the 'not in backups' list is only…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

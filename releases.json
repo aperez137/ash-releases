@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.270",
-      "tag": "v1.0.270",
+      "version": "1.0.271",
+      "tag": "v1.0.271",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "UTM backup: lines that differ only in random-looking values (message-auth, key material), and the time and checksum lines, no longer count as a change between copies.",
+      "notes": "UTM SSH reads wait for the CLI prompt instead of stopping after 3 quiet seconds, and the backup refuses a reply that does not end with the prompt: a long configuration is no longer cut in half.",
       "manual_steps": []
     }
   ]

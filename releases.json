@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.269",
-      "tag": "v1.0.269",
+      "version": "1.0.270",
+      "tag": "v1.0.270",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "UTM backup --explain also summarizes the still-differing lines by keyword, word count and changing positions (no values).",
+      "notes": "UTM backup: lines that differ only in random-looking values (message-auth, key material), and the time and checksum lines, no longer count as a change between copies.",
       "manual_steps": []
     }
   ]

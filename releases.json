@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.272",
-      "tag": "v1.0.272",
+      "version": "1.0.273",
+      "tag": "v1.0.273",
       "date": "2026-12-07",
       "min_from": "1.0.72",
-      "notes": "A switch registered through new-switch now gets the template's platform in NetBox and starts a lifecycle pass at once, so Oxidized picks it up; the UTM backups show in Configuration Backups with…",
+      "notes": "Access Log: logins to ASH, switches and UTMs (success and failure) over the retention window, daily chart, top users and addresses, per-device detail panel and a Dashboard card.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

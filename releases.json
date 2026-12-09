@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.277",
-      "tag": "v1.0.277",
+      "version": "1.0.278",
+      "tag": "v1.0.278",
       "date": "2026-12-09",
       "min_from": "1.0.72",
-      "notes": "The AOS 8 controller (platform AOS) now gets a configuration backup (Oxidized model aosw); the 'Not in backups' list has an Open in NetBox link per device and a Sync now button; the list + detail…",
+      "notes": "Configuration Backups: the list + detail block fills the screen down to the footer again (it was measured against an inner wrapper sized by its own content and collapsed to the minimum, leaving blank…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

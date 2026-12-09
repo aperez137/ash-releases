@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.278",
-      "tag": "v1.0.278",
+      "version": "1.0.279",
+      "tag": "v1.0.279",
       "date": "2026-12-09",
       "min_from": "1.0.72",
-      "notes": "Configuration Backups: the list + detail block fills the screen down to the footer again (it was measured against an inner wrapper sized by its own content and collapsed to the minimum, leaving blank…",
+      "notes": "Migrate switch wizard (ZTP, preview only, aos-s to aos-s with 48 to 24 port consolidation); new VIEW_CONFIG_BACKUPS permission (IT Manager) to read redacted configs, diffs and compliance in…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

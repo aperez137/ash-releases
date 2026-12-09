@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.276",
-      "tag": "v1.0.276",
-      "date": "2026-12-08",
+      "version": "1.0.277",
+      "tag": "v1.0.277",
+      "date": "2026-12-09",
       "min_from": "1.0.72",
-      "notes": "Configuration Backups: the device detail is organised in tabs (Config, Diff, History, ASH changes) with a version selector so the configuration takes all the height; the 'not in backups' list is only…",
+      "notes": "The AOS 8 controller (platform AOS) now gets a configuration backup (Oxidized model aosw); the 'Not in backups' list has an Open in NetBox link per device and a Sync now button; the list + detail…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

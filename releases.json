@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.281",
-      "tag": "v1.0.281",
+      "version": "1.0.282",
+      "tag": "v1.0.282",
       "date": "2026-12-09",
       "min_from": "1.0.72",
-      "notes": "Access Log is now the single view (Overview, Console sign-ins, SSH to this server).",
+      "notes": "Per-device history of changes (append-only ledger with applied lines, rollback lines, result and diff, API and CSV/JSON export).",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

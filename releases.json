@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.286",
-      "tag": "v1.0.286",
+      "version": "1.0.287",
+      "tag": "v1.0.287",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Change engine: per-device hard ceiling (device_max_s, 300 s) so a hung device cannot block the run; Dell OS6 syslog plan drops the rejected 'level' keyword.",
+      "notes": "Syslog Explorer: AOS-CX RFC 5424 timestamps are read, so the CX switches that send syslog stop showing as silent.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

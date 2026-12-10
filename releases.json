@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.285",
-      "tag": "v1.0.285",
+      "version": "1.0.286",
+      "tag": "v1.0.286",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Device navigation, step 2 (screens): Device Inventory panel gets 'Where it is' (Client > AP > Switch > Port chain with age and confidence, what ASH knows and does not know, action bar: View config…",
+      "notes": "Change engine: per-device hard ceiling (device_max_s, 300 s) so a hung device cannot block the run; Dell OS6 syslog plan drops the rejected 'level' keyword.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.282",
-      "tag": "v1.0.282",
-      "date": "2026-12-09",
+      "version": "1.0.283",
+      "tag": "v1.0.283",
+      "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Per-device history of changes (append-only ledger with applied lines, rollback lines, result and diff, API and CSV/JSON export).",
+      "notes": "Syslog pipeline step 1c: ASH applies the rules while ingesting (stores security/ops/raw-live/summary, size caps, raw rotation by size, disk and noisy-sender alerts, explain per sender), all keys in…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

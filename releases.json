@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.284",
-      "tag": "v1.0.284",
+      "version": "1.0.285",
+      "tag": "v1.0.285",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Device navigation, step 1: #cfg=<node> deep link into Configuration Backups, 'View config' / 'View backup history' button in Switch 360 and AP 360, AP uplink switch is now a link, the Core in IPAM…",
+      "notes": "Device navigation, step 2 (screens): Device Inventory panel gets 'Where it is' (Client > AP > Switch > Port chain with age and confidence, what ASH knows and does not know, action bar: View config…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

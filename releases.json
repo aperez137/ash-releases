@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.283",
-      "tag": "v1.0.283",
+      "version": "1.0.284",
+      "tag": "v1.0.284",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Syslog pipeline step 1c: ASH applies the rules while ingesting (stores security/ops/raw-live/summary, size caps, raw rotation by size, disk and noisy-sender alerts, explain per sender), all keys in…",
+      "notes": "Device navigation, step 1: #cfg=<node> deep link into Configuration Backups, 'View config' / 'View backup history' button in Switch 360 and AP 360, AP uplink switch is now a link, the Core in IPAM…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

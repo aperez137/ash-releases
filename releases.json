@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.290",
-      "tag": "v1.0.290",
-      "date": "2026-12-10",
+      "version": "1.0.291",
+      "tag": "v1.0.291",
+      "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Switch migration: the LLDP enable-notification port list follows the port map instead of being copied from the source switch.",
+      "notes": "Syslog fleet scope (no APs, controller and UTM first-class, retired targets); Device Inventory keeps the Where and when track.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

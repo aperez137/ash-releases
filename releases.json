@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.301",
-      "tag": "v1.0.301",
+      "version": "1.0.302",
+      "tag": "v1.0.302",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Clickable counts and vertical summary on Syslog pages",
+      "notes": "Block list: SonicWall MAC syntax from the device",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

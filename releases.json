@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.307",
-      "tag": "v1.0.307",
+      "version": "1.0.308",
+      "tag": "v1.0.308",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Port detail: learned MACs + config",
+      "notes": "Port MACs follow the LAG",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

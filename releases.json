@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.305",
-      "tag": "v1.0.305",
+      "version": "1.0.306",
+      "tag": "v1.0.306",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Block list runbook + design guide",
+      "notes": "Syslog: Cisco/Dell senders no longer look silent",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

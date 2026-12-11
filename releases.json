@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.291",
-      "tag": "v1.0.291",
+      "version": "1.0.292",
+      "tag": "v1.0.292",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Syslog fleet scope (no APs, controller and UTM first-class, retired targets); Device Inventory keeps the Where and when track.",
+      "notes": "Access Log by campus: donuts, scatter, heat map, flow, people vs automation",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

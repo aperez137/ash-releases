@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.292",
-      "tag": "v1.0.292",
+      "version": "1.0.293",
+      "tag": "v1.0.293",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Access Log by campus: donuts, scatter, heat map, flow, people vs automation",
+      "notes": "Block list B1: request, safety check, preview and approvals (no device writes)",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

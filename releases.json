@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.304",
-      "tag": "v1.0.304",
+      "version": "1.0.305",
+      "tag": "v1.0.305",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Block list: Aruba CX MAC ACL syntax",
+      "notes": "Block list runbook + design guide",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

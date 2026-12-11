@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.306",
-      "tag": "v1.0.306",
+      "version": "1.0.307",
+      "tag": "v1.0.307",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Syslog: Cisco/Dell senders no longer look silent",
+      "notes": "Port detail: learned MACs + config",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

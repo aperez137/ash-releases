@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.293",
-      "tag": "v1.0.293",
+      "version": "1.0.294",
+      "tag": "v1.0.294",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Block list B1: request, safety check, preview and approvals (no device writes)",
+      "notes": "Syslog matrix: configured / arriving / logins, sortable, donuts, compact",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

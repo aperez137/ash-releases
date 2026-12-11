@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.295",
-      "tag": "v1.0.295",
+      "version": "1.0.297",
+      "tag": "v1.0.297",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Access sources per device; no dead buttons; Migrate source table sortable with MAC",
+      "notes": "Syslog Server coverage matrix + detail; Migrate MAC removed",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

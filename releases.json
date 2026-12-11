@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.300",
-      "tag": "v1.0.300",
+      "version": "1.0.301",
+      "tag": "v1.0.301",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Fix Syslog Server page crash (CampusBar)",
+      "notes": "Clickable counts and vertical summary on Syslog pages",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

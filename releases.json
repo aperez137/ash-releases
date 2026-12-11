@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.288",
-      "tag": "v1.0.288",
+      "version": "1.0.289",
+      "tag": "v1.0.289",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Change engine: the per-device ceiling now grows with the number of lines of the change, so a long migration is not reported as hung.",
+      "notes": "Switch migration: the factory defaults of an erased 2930F no longer make the pre-flight call the destination non-base.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

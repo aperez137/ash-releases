@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.289",
-      "tag": "v1.0.289",
+      "version": "1.0.290",
+      "tag": "v1.0.290",
       "date": "2026-12-10",
       "min_from": "1.0.72",
-      "notes": "Switch migration: the factory defaults of an erased 2930F no longer make the pre-flight call the destination non-base.",
+      "notes": "Switch migration: the LLDP enable-notification port list follows the port map instead of being copied from the source switch.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

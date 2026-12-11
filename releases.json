@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.302",
-      "tag": "v1.0.302",
+      "version": "1.0.303",
+      "tag": "v1.0.303",
       "date": "2026-12-11",
       "min_from": "1.0.72",
-      "notes": "Block list: SonicWall MAC syntax from the device",
+      "notes": "Block list: 7220 denylist syntax",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.308",
-      "tag": "v1.0.308",
-      "date": "2026-12-11",
+      "version": "1.0.309",
+      "tag": "v1.0.309",
+      "date": "2026-12-12",
       "min_from": "1.0.72",
-      "notes": "Port MACs follow the LAG",
+      "notes": "Syslog: per-source last-heard ledger so quiet event-driven switches are no longer reported as never seen",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

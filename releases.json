@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.310",
-      "tag": "v1.0.310",
+      "version": "1.0.311",
+      "tag": "v1.0.311",
       "date": "2026-12-12",
       "min_from": "1.0.72",
-      "notes": "Syslog: Sources registry entries can stand for a device (sender address differs from the management IP)",
+      "notes": "Syslog: ArubaOS 8 controller logging read; devices out of NetBox scope left out of the module",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

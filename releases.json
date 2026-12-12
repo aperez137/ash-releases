@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.312",
-      "tag": "v1.0.312",
+      "version": "1.0.313",
+      "tag": "v1.0.313",
       "date": "2026-12-12",
       "min_from": "1.0.72",
-      "notes": "Syslog: new switches named like APs are listed; machines NetBox no longer lists are left out",
+      "notes": "Syslog: NetBox scope and role applied for real (lab switches left out, switches named like APs listed)",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.315",
-      "tag": "v1.0.315",
-      "date": "2026-12-12",
+      "version": "1.0.316",
+      "tag": "v1.0.316",
+      "date": "2026-12-13",
       "min_from": "1.0.72",
-      "notes": "Syslog: Coverage section uses the module's fleet and scope",
+      "notes": "Branding: new ASH tab icon (blue square, amber bar)",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

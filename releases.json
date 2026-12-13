@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.313",
-      "tag": "v1.0.313",
+      "version": "1.0.314",
+      "tag": "v1.0.314",
       "date": "2026-12-12",
       "min_from": "1.0.72",
-      "notes": "Syslog: NetBox scope and role applied for real (lab switches left out, switches named like APs listed)",
+      "notes": "New switch: syslog points at this ASH, not at the template's collector",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

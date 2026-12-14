@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.324",
-      "tag": "v1.0.324",
+      "version": "1.0.325",
+      "tag": "v1.0.325",
       "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Maintenance: housekeeping list and editable disk thresholds",
+      "notes": "Floating ping chip; SSH button works from every page",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

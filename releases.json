@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.318",
-      "tag": "v1.0.318",
+      "version": "1.0.319",
+      "tag": "v1.0.319",
       "date": "2026-12-13",
       "min_from": "1.0.72",
-      "notes": "Syslog silence floor + non-blocking firewall-history status",
+      "notes": "L2 Summary: Syslog column",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

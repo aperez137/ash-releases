@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.329",
-      "tag": "v1.0.329",
+      "version": "1.0.330",
+      "tag": "v1.0.330",
       "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Device Inventory option first for MAC/IP searches",
+      "notes": "IDS finding in FixKit",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

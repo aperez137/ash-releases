@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.320",
-      "tag": "v1.0.320",
-      "date": "2026-12-13",
+      "version": "1.0.321",
+      "tag": "v1.0.321",
+      "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Wireless: controller syslog events (Controller Events page)",
+      "notes": "AP 360 controller log, airtime evidence, Host 360 wireless device",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

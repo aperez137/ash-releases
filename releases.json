@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.322",
-      "tag": "v1.0.322",
+      "version": "1.0.323",
+      "tag": "v1.0.323",
       "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Fix: controller syslog reader for the real collector format",
+      "notes": "Ping/SSH on the switch in Where it is and in the Where is box",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

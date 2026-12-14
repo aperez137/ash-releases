@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.325",
-      "tag": "v1.0.325",
+      "version": "1.0.326",
+      "tag": "v1.0.326",
       "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Floating ping chip; SSH button works from every page",
+      "notes": "Finder placeholder fits and mentions devices",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

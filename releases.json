@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.327",
-      "tag": "v1.0.327",
+      "version": "1.0.328",
+      "tag": "v1.0.328",
       "date": "2026-12-14",
       "min_from": "1.0.72",
-      "notes": "Ping/SSH in AP 360 and Switch 360",
+      "notes": "Where is...? → Device Inventory cross-campus search",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

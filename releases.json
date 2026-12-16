@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.336",
-      "tag": "v1.0.336",
+      "version": "1.0.337",
+      "tag": "v1.0.337",
       "date": "2026-12-15",
       "min_from": "1.0.72",
-      "notes": "New Layer 2 > LLDP Neighbours page: MAC, switch and port of every LLDP neighbour with Locate, Switch 360 and SSH; same table in Wireless > Access Points",
+      "notes": "LLDP Neighbours as a switch matrix with per-switch ports; fixes garbled switch rows",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

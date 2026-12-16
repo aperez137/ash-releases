@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.351",
-      "tag": "v1.0.351",
+      "version": "1.0.352",
+      "tag": "v1.0.352",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Rogue DHCP alert shows MAC and manufacturer; NVIDIA Nemotron in the model watcher; current default model",
+      "notes": "Ask ASH answer modes + fast concept model; Cerebras; NVIDIA Nemotron fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

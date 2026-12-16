@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.350",
-      "tag": "v1.0.350",
+      "version": "1.0.351",
+      "tag": "v1.0.351",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Rogue DHCP detector excuses networks registered in IPAM",
+      "notes": "Rogue DHCP alert shows MAC and manufacturer; NVIDIA Nemotron in the model watcher; current default model",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

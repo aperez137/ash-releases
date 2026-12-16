@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.343",
-      "tag": "v1.0.343",
+      "version": "1.0.344",
+      "tag": "v1.0.344",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Wired Network audit: Syslog counts consistent, Flow Export labels, no page jump in Config viewer",
+      "notes": "RF Coverage served from cache; Port Descriptions uses its space; no page jump in L2 Checks",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

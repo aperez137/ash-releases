@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.341",
-      "tag": "v1.0.341",
+      "version": "1.0.342",
+      "tag": "v1.0.342",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "LLDP Neighbours: table fills the window, short vendor names, compact actions",
+      "notes": "LLDP Neighbours and L2 matrices: no page jump when selecting a row",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

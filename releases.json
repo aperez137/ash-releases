@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.346",
-      "tag": "v1.0.346",
+      "version": "1.0.347",
+      "tag": "v1.0.347",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Security alerts capped per pass with a digest; Dashboard security card reads sites in parallel",
+      "notes": "Telegram sender waits and retries on HTTP 429",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

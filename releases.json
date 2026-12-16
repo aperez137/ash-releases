@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.338",
-      "tag": "v1.0.338",
+      "version": "1.0.339",
+      "tag": "v1.0.339",
       "date": "2026-12-15",
       "min_from": "1.0.72",
-      "notes": "LLDP Neighbours: switch identity (IP, MAC, serial), active-ports-first card layout, cleaner neighbours",
+      "notes": "LLDP Neighbours: draggable divider, wider description, no wasted space",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

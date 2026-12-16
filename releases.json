@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.334",
-      "tag": "v1.0.334",
+      "version": "1.0.335",
+      "tag": "v1.0.335",
       "date": "2026-12-15",
       "min_from": "1.0.72",
-      "notes": "Syslog quiet vs never-seen; combined report gets the traffic and security chapter",
+      "notes": "LLDP findings: MAC, switch, port, Locate, Switch 360 and SSH in one row",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

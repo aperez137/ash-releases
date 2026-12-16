@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.348",
-      "tag": "v1.0.348",
+      "version": "1.0.349",
+      "tag": "v1.0.349",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "AI models real test + plain-words reasons; rogue AP and rogue DHCP alerts",
+      "notes": "Rogue findings in the Security Alerts tab; switch snooping/ARP log alerts; Central rogue AP probe",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

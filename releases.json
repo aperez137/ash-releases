@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.349",
-      "tag": "v1.0.349",
+      "version": "1.0.350",
+      "tag": "v1.0.350",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Rogue findings in the Security Alerts tab; switch snooping/ARP log alerts; Central rogue AP probe",
+      "notes": "Rogue DHCP detector excuses networks registered in IPAM",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.373",
-      "tag": "v1.0.373",
+      "version": "1.0.374",
+      "tag": "v1.0.374",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH answers where things are in ASH, what modules exist and what is scheduled",
+      "notes": "Ask ASH: Open buttons, device lookup by IP/MAC/serial, network problems today",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

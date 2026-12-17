@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.352",
-      "tag": "v1.0.352",
+      "version": "1.0.353",
+      "tag": "v1.0.353",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Ask ASH answer modes + fast concept model; Cerebras; NVIDIA Nemotron fix",
+      "notes": "AI keys in one place: Connectors and APIs",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

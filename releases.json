@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.360",
-      "tag": "v1.0.360",
+      "version": "1.0.361",
+      "tag": "v1.0.361",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "GreenLake, wireless data and Identity in the new visual language",
+      "notes": "Ask ASH public-model order and switches; Identity group rename",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

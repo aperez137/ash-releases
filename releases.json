@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.363",
-      "tag": "v1.0.363",
+      "version": "1.0.364",
+      "tag": "v1.0.364",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: selected model answers or fails fast; offer buttons do not change the selector; order list shows provider problems",
+      "notes": "Ask ASH: persistent anchor vectors, matcher time limit, honest waiting line",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

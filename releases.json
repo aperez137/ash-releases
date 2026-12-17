@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.368",
-      "tag": "v1.0.368",
+      "version": "1.0.369",
+      "tag": "v1.0.369",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH syslog answer readable",
+      "notes": "Ask ASH syslog wording",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

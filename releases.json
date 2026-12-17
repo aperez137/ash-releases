@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.357",
-      "tag": "v1.0.357",
+      "version": "1.0.358",
+      "tag": "v1.0.358",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Configuration page in the new visual language",
+      "notes": "Configuration panels redesigned inside",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.367",
-      "tag": "v1.0.367",
+      "version": "1.0.368",
+      "tag": "v1.0.368",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: hide local models that are not installed",
+      "notes": "Ask ASH syslog answer readable",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

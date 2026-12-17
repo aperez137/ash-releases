@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.374",
-      "tag": "v1.0.374",
+      "version": "1.0.375",
+      "tag": "v1.0.375",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: Open buttons, device lookup by IP/MAC/serial, network problems today",
+      "notes": "Ask ASH: Open SSH/syslog/backup/service-config buttons, LLDP neighbours, network numbers",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

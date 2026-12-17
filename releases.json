@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.359",
-      "tag": "v1.0.359",
+      "version": "1.0.360",
+      "tag": "v1.0.360",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Configuration layout: wide sections",
+      "notes": "GreenLake, wireless data and Identity in the new visual language",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

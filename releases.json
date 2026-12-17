@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.354",
-      "tag": "v1.0.354",
+      "version": "1.0.355",
+      "tag": "v1.0.355",
       "date": "2026-12-16",
       "min_from": "1.0.72",
-      "notes": "Configuration: redundant AI Providers card removed",
+      "notes": "Configuration: broken Prodigy block removed, better use of space",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

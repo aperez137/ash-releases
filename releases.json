@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.365",
-      "tag": "v1.0.365",
+      "version": "1.0.366",
+      "tag": "v1.0.366",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: site named in the question, site-aware matching, keyword tie-break, AP counts",
+      "notes": "Ask ASH: fleet lists with firmware, readable syslog, honest note for all-site sources",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

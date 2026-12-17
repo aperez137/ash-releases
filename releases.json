@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.376",
-      "tag": "v1.0.376",
+      "version": "1.0.377",
+      "tag": "v1.0.377",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: backup requests open Configuration; clearer unknown-MAC answer",
+      "notes": "Ask ASH: multi-item lookups, real tables, tidier device answers",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

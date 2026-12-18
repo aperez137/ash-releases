@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.405",
-      "tag": "v1.0.405",
+      "version": "1.0.406",
+      "tag": "v1.0.406",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Access Log activity chart, ping/SSH icons; Locator ping/SSH",
+      "notes": "Switch 360 port panel on the right; LLDP switch column selectable and sortable",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

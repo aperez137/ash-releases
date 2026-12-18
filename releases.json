@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.379",
-      "tag": "v1.0.379",
+      "version": "1.0.380",
+      "tag": "v1.0.380",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: who-is-connected via LLDP, where-is ranking, tidier problem list",
+      "notes": "Ask ASH: relevant screens when there is no data, AP counts, module finder",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

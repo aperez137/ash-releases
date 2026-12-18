@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.397",
-      "tag": "v1.0.397",
+      "version": "1.0.398",
+      "tag": "v1.0.398",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Names audit",
+      "notes": "Sentinel env fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

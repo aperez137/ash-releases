@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.399",
-      "tag": "v1.0.399",
+      "version": "1.0.400",
+      "tag": "v1.0.400",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "End devices carry IP",
+      "notes": "Printers carry MAC and IP",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

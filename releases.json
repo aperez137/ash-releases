@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.386",
-      "tag": "v1.0.386",
-      "date": "2026-12-17",
+      "version": "1.0.387",
+      "tag": "v1.0.387",
+      "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Ask ASH lists switches that are down",
+      "notes": "Ask ASH names non-reporting switches",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.391",
-      "tag": "v1.0.391",
+      "version": "1.0.392",
+      "tag": "v1.0.392",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Typo-tolerant IPs, switch MAC addresses",
+      "notes": "Switch MAC list honours the port",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

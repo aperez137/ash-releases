@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.390",
-      "tag": "v1.0.390",
+      "version": "1.0.391",
+      "tag": "v1.0.391",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Event ID guide, Access Log by device, who changed each config",
+      "notes": "Typo-tolerant IPs, switch MAC addresses",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

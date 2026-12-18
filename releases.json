@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.392",
-      "tag": "v1.0.392",
+      "version": "1.0.393",
+      "tag": "v1.0.393",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Switch MAC list honours the port",
+      "notes": "Security > Firewall: one place for the firewall - **Access Log > Which devices report:** the device list is now a table you can widen (drag the bar between the list and the detail) with columns you…",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

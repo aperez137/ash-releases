@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.389",
-      "tag": "v1.0.389",
+      "version": "1.0.390",
+      "tag": "v1.0.390",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Access Log device filters fixed, clearer empty states, faster",
+      "notes": "Event ID guide, Access Log by device, who changed each config",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

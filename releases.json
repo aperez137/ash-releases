@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.394",
-      "tag": "v1.0.394",
+      "version": "1.0.395",
+      "tag": "v1.0.395",
       "date": "2026-12-18",
       "min_from": "1.0.72",
-      "notes": "Access Log evolved",
+      "notes": "Access Log and Firewall polish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

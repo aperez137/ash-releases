@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.383",
-      "tag": "v1.0.383",
+      "version": "1.0.384",
+      "tag": "v1.0.384",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH Spanish polish",
+      "notes": "Ask ASH plural lookups, switches down, more Spanish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

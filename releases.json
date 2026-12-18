@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.382",
-      "tag": "v1.0.382",
+      "version": "1.0.383",
+      "tag": "v1.0.383",
       "date": "2026-12-17",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: ACL requests open Configuration, did-you-mean for mistyped IPs",
+      "notes": "Ask ASH Spanish polish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

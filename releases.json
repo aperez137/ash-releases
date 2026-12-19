@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.407",
-      "tag": "v1.0.407",
-      "date": "2026-12-18",
+      "version": "1.0.408",
+      "tag": "v1.0.408",
+      "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Access Log: stop reading MAC bytes and message words as users",
+      "notes": "Port Descriptions Digest: daily prepared corrections, one-click review",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

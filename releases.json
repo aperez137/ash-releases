@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.414",
-      "tag": "v1.0.414",
+      "version": "1.0.415",
+      "tag": "v1.0.415",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Syslog unified in Monitoring",
+      "notes": "Push preflight shows the unparseable read-back",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

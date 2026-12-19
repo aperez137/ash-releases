@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.415",
-      "tag": "v1.0.415",
+      "version": "1.0.416",
+      "tag": "v1.0.416",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Push preflight shows the unparseable read-back",
+      "notes": "Port descriptions push: AOS-S login banner and backup lookup fixed",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

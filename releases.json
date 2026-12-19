@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.408",
-      "tag": "v1.0.408",
+      "version": "1.0.409",
+      "tag": "v1.0.409",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Port Descriptions Digest: daily prepared corrections, one-click review",
+      "notes": "Access Log detail tabs, People chip counts, Last access, Locator spacing",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

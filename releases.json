@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.412",
-      "tag": "v1.0.412",
+      "version": "1.0.413",
+      "tag": "v1.0.413",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Firewall Summary fix, Ask ASH fact cards, monitored device types",
+      "notes": "Firewall Summary degrades per query",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

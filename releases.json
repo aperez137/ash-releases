@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.428",
-      "tag": "v1.0.428",
+      "version": "1.0.429",
+      "tag": "v1.0.429",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Override de sincronización llega al colector",
+      "notes": "Pins por MAC y estado de limitación de plataforma",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

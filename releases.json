@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.426",
-      "tag": "v1.0.426",
+      "version": "1.0.427",
+      "tag": "v1.0.427",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Enable con la credencial de la plataforma",
+      "notes": "Override auditado en la sincronización L2",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

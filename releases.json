@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.421",
-      "tag": "v1.0.421",
-      "date": "2026-12-19",
+      "version": "1.0.422",
+      "tag": "v1.0.422",
+      "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Keepalive de VSX detectado",
+      "notes": "Campos sin evidencia quedan en blanco",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

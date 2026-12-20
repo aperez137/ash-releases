@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.425",
-      "tag": "v1.0.425",
+      "version": "1.0.426",
+      "tag": "v1.0.426",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Paso enable en sesiones a nivel usuario",
+      "notes": "Enable con la credencial de la plataforma",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

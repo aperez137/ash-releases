@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.416",
-      "tag": "v1.0.416",
+      "version": "1.0.417",
+      "tag": "v1.0.417",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "Port descriptions push: AOS-S login banner and backup lookup fixed",
+      "notes": "Port descriptions: grid refreshes after a push",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

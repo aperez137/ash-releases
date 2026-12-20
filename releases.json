@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.423",
-      "tag": "v1.0.423",
+      "version": "1.0.424",
+      "tag": "v1.0.424",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "No proponer LAG que la plataforma no puede nombrar",
+      "notes": "Dell OS6: nombre largo de interfaz",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

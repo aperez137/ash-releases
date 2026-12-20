@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.422",
-      "tag": "v1.0.422",
+      "version": "1.0.423",
+      "tag": "v1.0.423",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Campos sin evidencia quedan en blanco",
+      "notes": "No proponer LAG que la plataforma no puede nombrar",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

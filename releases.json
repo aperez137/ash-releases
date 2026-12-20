@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.418",
-      "tag": "v1.0.418",
+      "version": "1.0.419",
+      "tag": "v1.0.419",
       "date": "2026-12-19",
       "min_from": "1.0.72",
-      "notes": "AP con IP/MAC/serial y protocolo de enlace, editables en el front",
+      "notes": "Nombre de AP sin duplicados",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

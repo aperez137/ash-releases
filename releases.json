@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.430",
-      "tag": "v1.0.430",
+      "version": "1.0.431",
+      "tag": "v1.0.431",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Tablero diario Today y Ask ASH con guías y ubicaciones",
+      "notes": "Today: switches excluidos no son fallos",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

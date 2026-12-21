@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.429",
-      "tag": "v1.0.429",
+      "version": "1.0.430",
+      "tag": "v1.0.430",
       "date": "2026-12-20",
       "min_from": "1.0.72",
-      "notes": "Pins por MAC y estado de limitación de plataforma",
+      "notes": "Tablero diario Today y Ask ASH con guías y ubicaciones",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

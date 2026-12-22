@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.440",
-      "tag": "v1.0.440",
+      "version": "1.0.441",
+      "tag": "v1.0.441",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Today settings: collector parts a switch does not have no longer count as failed",
+      "notes": "Port descriptions: vendor-only names get the MAC tail; Ask ASH learns the descriptions automation",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

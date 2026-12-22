@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.431",
-      "tag": "v1.0.431",
-      "date": "2026-12-20",
+      "version": "1.0.432",
+      "tag": "v1.0.432",
+      "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Today: switches excluidos no son fallos",
+      "notes": "Colector L2 respeta roles lab de NetBox",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

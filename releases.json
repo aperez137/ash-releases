@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.438",
-      "tag": "v1.0.438",
+      "version": "1.0.439",
+      "tag": "v1.0.439",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Autopilot for port descriptions (off by default); platform-limited ports blocked in Send",
+      "notes": "L2 collector retries with a smaller SNMP batch when a switch never answers a big one (Dell LLDP); Send to switch: no unverified warnings on platforms already written",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

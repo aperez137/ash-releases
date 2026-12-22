@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.435",
-      "tag": "v1.0.435",
+      "version": "1.0.436",
+      "tag": "v1.0.436",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Dell Po read-back paging fix, campus maintenance mode, lab switches out of the Today fleet, Trk limit wins over old reviews.",
+      "notes": "Study view: full-screen config reader",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.441",
-      "tag": "v1.0.441",
+      "version": "1.0.442",
+      "tag": "v1.0.442",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Port descriptions: vendor-only names get the MAC tail; Ask ASH learns the descriptions automation",
+      "notes": "Ask ASH answers in English by default; Answer language setting",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

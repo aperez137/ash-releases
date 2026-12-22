@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.434",
-      "tag": "v1.0.434",
+      "version": "1.0.435",
+      "tag": "v1.0.435",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Dell Po description is written, read back and counted; Trk on AOS-S stays a platform limit.",
+      "notes": "Dell Po read-back paging fix, campus maintenance mode, lab switches out of the Today fleet, Trk limit wins over old reviews.",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

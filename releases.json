@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.437",
-      "tag": "v1.0.437",
+      "version": "1.0.438",
+      "tag": "v1.0.438",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Dell Po read-back no longer cut at 2000 characters",
+      "notes": "Autopilot for port descriptions (off by default); platform-limited ports blocked in Send",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

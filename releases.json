@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.436",
-      "tag": "v1.0.436",
+      "version": "1.0.437",
+      "tag": "v1.0.437",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Study view: full-screen config reader",
+      "notes": "Dell Po read-back no longer cut at 2000 characters",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

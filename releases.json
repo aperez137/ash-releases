@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.439",
-      "tag": "v1.0.439",
+      "version": "1.0.440",
+      "tag": "v1.0.440",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "L2 collector retries with a smaller SNMP batch when a switch never answers a big one (Dell LLDP); Send to switch: no unverified warnings on platforms already written",
+      "notes": "Today settings: collector parts a switch does not have no longer count as failed",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.447",
-      "tag": "v1.0.447",
+      "version": "1.0.448",
+      "tag": "v1.0.448",
       "date": "2026-12-23",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: automatic tables for every answer",
+      "notes": "Ask ASH: ports pending the standard description",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

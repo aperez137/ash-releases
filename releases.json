@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.444",
-      "tag": "v1.0.444",
-      "date": "2026-12-22",
+      "version": "1.0.445",
+      "tag": "v1.0.445",
+      "date": "2026-12-23",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: campus outage duration and more natural questions",
+      "notes": "Ask ASH: tables, readable times, clearer model buttons",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

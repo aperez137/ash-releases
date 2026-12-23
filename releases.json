@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.450",
-      "tag": "v1.0.450",
+      "version": "1.0.451",
+      "tag": "v1.0.451",
       "date": "2026-12-23",
       "min_from": "1.0.72",
-      "notes": "Ask ASH eval fixtures",
+      "notes": "Ask ASH: status questions are not orders",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

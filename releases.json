@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.453",
-      "tag": "v1.0.453",
+      "version": "1.0.454",
+      "tag": "v1.0.454",
       "date": "2026-12-23",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: rescue of abstentions for port description and VLAN ports",
+      "notes": "Ask ASH: device reachability questions",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

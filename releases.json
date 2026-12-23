@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.443",
-      "tag": "v1.0.443",
+      "version": "1.0.444",
+      "tag": "v1.0.444",
       "date": "2026-12-22",
       "min_from": "1.0.72",
-      "notes": "Ask ASH answers port-description change questions; IOS-XE hardening change types",
+      "notes": "Ask ASH: campus outage duration and more natural questions",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

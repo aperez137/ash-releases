@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.467",
-      "tag": "v1.0.467",
+      "version": "1.0.468",
+      "tag": "v1.0.468",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: packet captures and ZTP",
+      "notes": "Ask ASH: per-site Wi-Fi numbers, chat polish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

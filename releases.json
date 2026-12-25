@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.460",
-      "tag": "v1.0.460",
+      "version": "1.0.461",
+      "tag": "v1.0.461",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Collectors by simple name, launched from Ask ASH",
+      "notes": "Collector families and simple names",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

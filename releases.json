@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.455",
-      "tag": "v1.0.455",
-      "date": "2026-12-23",
+      "version": "1.0.456",
+      "tag": "v1.0.456",
+      "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: one device down is not the fleet list",
+      "notes": "Ask ASH: output-format test",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.466",
-      "tag": "v1.0.466",
+      "version": "1.0.467",
+      "tag": "v1.0.467",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Security digests cache",
+      "notes": "Ask ASH: packet captures and ZTP",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

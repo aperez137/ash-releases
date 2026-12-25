@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.462",
-      "tag": "v1.0.462",
+      "version": "1.0.463",
+      "tag": "v1.0.463",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "IPAM scan subnet cap raised to fit the catalogue",
+      "notes": "Collector last-run age in Ask ASH",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

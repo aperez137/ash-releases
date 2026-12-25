@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.459",
-      "tag": "v1.0.459",
+      "version": "1.0.460",
+      "tag": "v1.0.460",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Editable caches, IPAM and lifecycle in Ask ASH",
+      "notes": "Collectors by simple name, launched from Ask ASH",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

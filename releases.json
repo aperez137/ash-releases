@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.471",
-      "tag": "v1.0.471",
+      "version": "1.0.472",
+      "tag": "v1.0.472",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ask ASH chat polish",
+      "notes": "Ask ASH: PoE ports per campus/switch, APs per switch",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

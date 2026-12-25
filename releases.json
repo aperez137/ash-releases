@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.468",
-      "tag": "v1.0.468",
+      "version": "1.0.469",
+      "tag": "v1.0.469",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: per-site Wi-Fi numbers, chat polish",
+      "notes": "IPAM sweeps run in batches",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

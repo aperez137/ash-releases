@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.458",
-      "tag": "v1.0.458",
+      "version": "1.0.459",
+      "tag": "v1.0.459",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Session redirect, speed, platform status",
+      "notes": "Editable caches, IPAM and lifecycle in Ask ASH",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

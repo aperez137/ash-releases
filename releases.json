@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.469",
-      "tag": "v1.0.469",
+      "version": "1.0.470",
+      "tag": "v1.0.470",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "IPAM sweeps run in batches",
+      "notes": "Fix IPAM overlap, Ask ASH layout, site named in question",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

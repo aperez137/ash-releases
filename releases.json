@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.484",
-      "tag": "v1.0.484",
+      "version": "1.0.485",
+      "tag": "v1.0.485",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: question menu scrolls, search with highlights",
+      "notes": "Access: users keep up with their built-in role (IT Manager gets Ask ASH)",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

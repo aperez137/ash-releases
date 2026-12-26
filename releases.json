@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.502",
-      "tag": "v1.0.502",
+      "version": "1.0.503",
+      "tag": "v1.0.503",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: visible mic/speaker state",
+      "notes": "Ask ASH: Spanish deterministic answers, server dictation fallback",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

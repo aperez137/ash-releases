@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.488",
-      "tag": "v1.0.488",
+      "version": "1.0.489",
+      "tag": "v1.0.489",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: real switch health (CPU, memory, temp, fans, PSU, PoE); typeset formulas in answers",
+      "notes": "Ask ASH: 30 new menu questions, per-switch port problems, firmware table, ports up/down",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

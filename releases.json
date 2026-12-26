@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.475",
-      "tag": "v1.0.475",
+      "version": "1.0.476",
+      "tag": "v1.0.476",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ports with problems in Ask ASH; slow pages warmed at startup",
+      "notes": "Ask ASH question menu: PoE, Wi-Fi and port-problem questions",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

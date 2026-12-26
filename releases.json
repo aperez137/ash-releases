@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.479",
-      "tag": "v1.0.479",
+      "version": "1.0.480",
+      "tag": "v1.0.480",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: visible scrollbar and scroll-to-start button",
+      "notes": "Ask ASH: device card for 'what is the LAG-NN switch'",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

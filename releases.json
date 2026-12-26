@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.478",
-      "tag": "v1.0.478",
-      "date": "2026-12-25",
+      "version": "1.0.479",
+      "tag": "v1.0.479",
+      "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: open SSH with the short .NN address",
+      "notes": "Ask ASH: visible scrollbar and scroll-to-start button",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

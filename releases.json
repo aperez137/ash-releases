@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.476",
-      "tag": "v1.0.476",
+      "version": "1.0.477",
+      "tag": "v1.0.477",
       "date": "2026-12-25",
       "min_from": "1.0.72",
-      "notes": "Ask ASH question menu: PoE, Wi-Fi and port-problem questions",
+      "notes": "Ask ASH how-to guide for port restart, PoE and counters",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

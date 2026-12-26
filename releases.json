@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.497",
-      "tag": "v1.0.497",
+      "version": "1.0.498",
+      "tag": "v1.0.498",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: verified images from Wikipedia",
+      "notes": "Ask ASH: voice dictation, read aloud, math polish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

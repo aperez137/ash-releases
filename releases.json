@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.490",
-      "tag": "v1.0.490",
+      "version": "1.0.491",
+      "tag": "v1.0.491",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: LaTeX instruction for science answers, switch reload how-to",
+      "notes": "Ask ASH: formulas in a proper math font, never inherit bold",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

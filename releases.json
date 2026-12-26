@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.495",
-      "tag": "v1.0.495",
+      "version": "1.0.496",
+      "tag": "v1.0.496",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: nicer charts, Spanish port-error phrasing",
+      "notes": "Ask ASH: ChatGPT-style math fonts and more STEM notation",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

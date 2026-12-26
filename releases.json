@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.489",
-      "tag": "v1.0.489",
+      "version": "1.0.490",
+      "tag": "v1.0.490",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: 30 new menu questions, per-switch port problems, firmware table, ports up/down",
+      "notes": "Ask ASH: LaTeX instruction for science answers, switch reload how-to",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

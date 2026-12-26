@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.493",
-      "tag": "v1.0.493",
+      "version": "1.0.494",
+      "tag": "v1.0.494",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: charts (scatter/line/bar/histogram/functions) and CPU/memory chart in switch health",
+      "notes": "Ask ASH: chart labels with superscripts/subscripts",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

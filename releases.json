@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.508",
-      "tag": "v1.0.508",
-      "date": "2026-12-26",
+      "version": "1.0.509",
+      "tag": "v1.0.509",
+      "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Local vision model validates pictures",
+      "notes": "Picture subject fix, vision budget, English aliases, star-map search",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.510",
-      "tag": "v1.0.510",
+      "version": "1.0.511",
+      "tag": "v1.0.511",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Wikipedia closest-title search, honest 404 message, more aliases",
+      "notes": "APs-down lead, PoE routing, config-changes routing, Spanish rules",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

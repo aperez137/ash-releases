@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.522",
-      "tag": "v1.0.522",
+      "version": "1.0.523",
+      "tag": "v1.0.523",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy orbital mechanics cards 13-16",
+      "notes": "Ask ASH: plot this table, tolerant charts",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

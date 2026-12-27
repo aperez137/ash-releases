@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.530",
-      "tag": "v1.0.530",
+      "version": "1.0.531",
+      "tag": "v1.0.531",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy: module 6 lessons",
+      "notes": "Academy: Module 7 digital twins",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

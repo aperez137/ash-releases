@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.512",
-      "tag": "v1.0.512",
+      "version": "1.0.513",
+      "tag": "v1.0.513",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Port-number questions, APs down lead, PoE routing",
+      "notes": "Public picture requests skip the device lookup; duplicate pictures removed",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

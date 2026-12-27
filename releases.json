@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.527",
-      "tag": "v1.0.527",
+      "version": "1.0.528",
+      "tag": "v1.0.528",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Module 2 lessons",
+      "notes": "Module 3 and xDSL/DOCSIS lessons",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

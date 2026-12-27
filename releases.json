@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.521",
-      "tag": "v1.0.521",
+      "version": "1.0.522",
+      "tag": "v1.0.522",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy cards 10-12, OpenAI partial answers",
+      "notes": "Academy orbital mechanics cards 13-16",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

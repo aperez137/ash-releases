@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.518",
-      "tag": "v1.0.518",
+      "version": "1.0.519",
+      "tag": "v1.0.519",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Learn Academy part 1: Nyquist/Shannon, PCM/PDH, SONET/SDH with labs",
+      "notes": "Academy cards 4-5, OpenAI output cap",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

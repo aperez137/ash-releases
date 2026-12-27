@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.529",
-      "tag": "v1.0.529",
+      "version": "1.0.530",
+      "tag": "v1.0.530",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy: GPON, MPLS, LTE, NTN, orbits",
+      "notes": "Academy: module 6 lessons",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

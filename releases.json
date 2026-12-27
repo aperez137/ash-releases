@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.526",
-      "tag": "v1.0.526",
+      "version": "1.0.527",
+      "tag": "v1.0.527",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy lesson layout",
+      "notes": "Module 2 lessons",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

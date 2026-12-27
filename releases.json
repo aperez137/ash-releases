@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.504",
-      "tag": "v1.0.504",
+      "version": "1.0.505",
+      "tag": "v1.0.505",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: modules, sources, AP performance",
+      "notes": "AP number matches AP names",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

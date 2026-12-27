@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.511",
-      "tag": "v1.0.511",
+      "version": "1.0.512",
+      "tag": "v1.0.512",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "APs-down lead, PoE routing, config-changes routing, Spanish rules",
+      "notes": "Port-number questions, APs down lead, PoE routing",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

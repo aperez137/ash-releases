@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.524",
-      "tag": "v1.0.524",
+      "version": "1.0.525",
+      "tag": "v1.0.525",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Ask ASH to Academy links",
+      "notes": "Image search fallbacks",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

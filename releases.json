@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.505",
-      "tag": "v1.0.505",
+      "version": "1.0.506",
+      "tag": "v1.0.506",
       "date": "2026-12-26",
       "min_from": "1.0.72",
-      "notes": "AP number matches AP names",
+      "notes": "Saved answers follow the chat language; unrelated pictures filtered",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.531",
-      "tag": "v1.0.531",
+      "version": "1.0.532",
+      "tag": "v1.0.532",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy: Module 7 digital twins",
+      "notes": "Learn: equations, visuals, self-checks, audit fixes; Security Analytics site-case fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

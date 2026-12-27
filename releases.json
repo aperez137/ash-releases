@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.528",
-      "tag": "v1.0.528",
+      "version": "1.0.529",
+      "tag": "v1.0.529",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Module 3 and xDSL/DOCSIS lessons",
+      "notes": "Academy: GPON, MPLS, LTE, NTN, orbits",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.533",
-      "tag": "v1.0.533",
+      "version": "1.0.534",
+      "tag": "v1.0.534",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: answers no longer cut off before a chart ends",
+      "notes": "Learn: learning-path math, lab pictures under the text",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

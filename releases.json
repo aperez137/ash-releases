@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.517",
-      "tag": "v1.0.517",
+      "version": "1.0.518",
+      "tag": "v1.0.518",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "RTT card in Protocol Explorer; Ask ASH function graphs",
+      "notes": "Learn Academy part 1: Nyquist/Shannon, PCM/PDH, SONET/SDH with labs",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

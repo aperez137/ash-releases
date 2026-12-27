@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.514",
-      "tag": "v1.0.514",
+      "version": "1.0.515",
+      "tag": "v1.0.515",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Picture requests skip the device lookup; AP counts fully Spanish",
+      "notes": "OpenAI long answers; image subject fallback",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

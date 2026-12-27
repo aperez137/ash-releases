@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.519",
-      "tag": "v1.0.519",
+      "version": "1.0.520",
+      "tag": "v1.0.520",
       "date": "2026-12-27",
       "min_from": "1.0.72",
-      "notes": "Academy cards 4-5, OpenAI output cap",
+      "notes": "Academy cards 6-9, OpenAI streaming",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

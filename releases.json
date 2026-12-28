@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.541",
-      "tag": "v1.0.541",
+      "version": "1.0.542",
+      "tag": "v1.0.542",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH Academy answers, routing and Spanish fixes",
+      "notes": "Ask ASH: faster first answer, switch-errors routing fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

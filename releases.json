@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.545",
-      "tag": "v1.0.545",
+      "version": "1.0.546",
+      "tag": "v1.0.546",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Syslog collector survives reboots",
+      "notes": "Ask ASH server health, Academy comparisons, IP owner lookup",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

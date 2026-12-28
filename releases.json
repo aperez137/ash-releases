@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.544",
-      "tag": "v1.0.544",
+      "version": "1.0.545",
+      "tag": "v1.0.545",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Syslog silent alert covers an empty live file",
+      "notes": "Syslog collector survives reboots",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

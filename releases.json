@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.539",
-      "tag": "v1.0.539",
+      "version": "1.0.540",
+      "tag": "v1.0.540",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Learn teaching method, path numbering, NetFlow endpoint cache",
+      "notes": "Ask ASH warm start and queued image send; Learn audit; Security dedupe",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

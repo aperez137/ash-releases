@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.540",
-      "tag": "v1.0.540",
+      "version": "1.0.541",
+      "tag": "v1.0.541",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH warm start and queued image send; Learn audit; Security dedupe",
+      "notes": "Ask ASH Academy answers, routing and Spanish fixes",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.536",
-      "tag": "v1.0.536",
-      "date": "2026-12-27",
+      "version": "1.0.537",
+      "tag": "v1.0.537",
+      "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Analytics cleanup, Ask ASH calculator, howto routing fix",
+      "notes": "Ask ASH calculator: transfer time, Shannon",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

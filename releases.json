@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.542",
-      "tag": "v1.0.542",
+      "version": "1.0.543",
+      "tag": "v1.0.543",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: faster first answer, switch-errors routing fix",
+      "notes": "Syslog silent alert, Analytics dedupe, Spanish leftovers, Learn sources",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

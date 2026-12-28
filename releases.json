@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.546",
-      "tag": "v1.0.546",
+      "version": "1.0.547",
+      "tag": "v1.0.547",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH server health, Academy comparisons, IP owner lookup",
+      "notes": "Ask ASH: container focus, VLAN catalogue",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

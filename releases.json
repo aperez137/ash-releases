@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.537",
-      "tag": "v1.0.537",
+      "version": "1.0.538",
+      "tag": "v1.0.538",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH calculator: transfer time, Shannon",
+      "notes": "Learn path jump, quiz math, Ask ASH formula spacing",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.543",
-      "tag": "v1.0.543",
+      "version": "1.0.544",
+      "tag": "v1.0.544",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Syslog silent alert, Analytics dedupe, Spanish leftovers, Learn sources",
+      "notes": "Syslog silent alert covers an empty live file",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

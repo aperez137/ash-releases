@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.568",
-      "tag": "v1.0.568",
+      "version": "1.0.569",
+      "tag": "v1.0.569",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "SSH presence idle, page layout, round 5 cache, freshness, LAN audit",
+      "notes": "Layout classes, SSH reconnect for idle, Ask ASH eval, learn labs, health score config",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

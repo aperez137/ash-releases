@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.558",
-      "tag": "v1.0.558",
+      "version": "1.0.559",
+      "tag": "v1.0.559",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: one-row header",
+      "notes": "Satellite training course, Ask ASH failover, collector time on more screens",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

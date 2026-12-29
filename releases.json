@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.556",
-      "tag": "v1.0.556",
+      "version": "1.0.557",
+      "tag": "v1.0.557",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Satellite Lab: compact charts",
+      "notes": "Menu and page names agree",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.550",
-      "tag": "v1.0.550",
+      "version": "1.0.551",
+      "tag": "v1.0.551",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Data freshness phase 2: port anomalies, NetCheck, switch performance, syslog; startup pre-load",
+      "notes": "Satellite Lab: NTN 3GPP, Lunar relays and Atlas",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

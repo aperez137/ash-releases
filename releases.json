@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.562",
-      "tag": "v1.0.562",
+      "version": "1.0.563",
+      "tag": "v1.0.563",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Hotfix Operate consoles, cold-start performance, PoE tile, launcher progress",
+      "notes": "Console prompt, cold-start performance round 2-4, naming",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.559",
-      "tag": "v1.0.559",
+      "version": "1.0.560",
+      "tag": "v1.0.560",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Satellite training course, Ask ASH failover, collector time on more screens",
+      "notes": "Ask ASH question decomposition, collector time wave 3, naming coherence",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

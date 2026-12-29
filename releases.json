@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.553",
-      "tag": "v1.0.553",
-      "date": "2026-12-28",
+      "version": "1.0.554",
+      "tag": "v1.0.554",
+      "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Satellite Lab chart readability",
+      "notes": "Smooth charts, snapshot time fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

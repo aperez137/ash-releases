@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.567",
-      "tag": "v1.0.567",
+      "version": "1.0.568",
+      "tag": "v1.0.568",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "SSH status clock, copy last output, session jump keys",
+      "notes": "SSH presence idle, page layout, round 5 cache, freshness, LAN audit",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

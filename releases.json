@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.566",
-      "tag": "v1.0.566",
+      "version": "1.0.567",
+      "tag": "v1.0.567",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "SSH reconnect placement, single paste, site switch next to filters",
+      "notes": "SSH status clock, copy last output, session jump keys",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

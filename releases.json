@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.565",
-      "tag": "v1.0.565",
+      "version": "1.0.566",
+      "tag": "v1.0.566",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "SSH console copy/paste, LAN tools, Ask ASH capabilities",
+      "notes": "SSH reconnect placement, single paste, site switch next to filters",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

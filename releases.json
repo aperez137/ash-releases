@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.554",
-      "tag": "v1.0.554",
+      "version": "1.0.555",
+      "tag": "v1.0.555",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Smooth charts, snapshot time fix",
+      "notes": "New menu structure and module continuity",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

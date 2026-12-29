@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.548",
-      "tag": "v1.0.548",
+      "version": "1.0.549",
+      "tag": "v1.0.549",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "STEM calculator with sources, formula rendering fixes, UDP and VLAN Learn cards",
+      "notes": "Data freshness phase 1: shared classifier and badge; switches fleet, firewall events and overview show the real data time",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

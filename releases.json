@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.547",
-      "tag": "v1.0.547",
+      "version": "1.0.548",
+      "tag": "v1.0.548",
       "date": "2026-12-28",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: container focus, VLAN catalogue",
+      "notes": "STEM calculator with sources, formula rendering fixes, UDP and VLAN Learn cards",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

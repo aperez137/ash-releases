@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.560",
-      "tag": "v1.0.560",
+      "version": "1.0.561",
+      "tag": "v1.0.561",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Ask ASH question decomposition, collector time wave 3, naming coherence",
+      "notes": "Satellite Lab round 2, PoE and MTU missions in Switching Lab, Routing Lab fixes",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

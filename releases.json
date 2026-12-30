@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.571",
-      "tag": "v1.0.571",
+      "version": "1.0.572",
+      "tag": "v1.0.572",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Single frame everywhere, Back/Forward fix, SSH redesign, Ask ASH round 3, freshness, speed",
+      "notes": "SSH: single blue Reconnect, neutral tabs",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

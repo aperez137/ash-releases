@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.570",
-      "tag": "v1.0.570",
+      "version": "1.0.571",
+      "tag": "v1.0.571",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "Single page frame, NetBox chart, Ask ASH, speed round 6, labs",
+      "notes": "Single frame everywhere, Back/Forward fix, SSH redesign, Ask ASH round 3, freshness, speed",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.572",
-      "tag": "v1.0.572",
+      "version": "1.0.573",
+      "tag": "v1.0.573",
       "date": "2026-12-29",
       "min_from": "1.0.72",
-      "notes": "SSH: single blue Reconnect, neutral tabs",
+      "notes": "SSH Reconnect button style fix",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

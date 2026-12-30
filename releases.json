@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.573",
-      "tag": "v1.0.573",
-      "date": "2026-12-29",
+      "version": "1.0.574",
+      "tag": "v1.0.574",
+      "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "SSH Reconnect button style fix",
+      "notes": "Collector time badges, Ask ASH round 4, speed round 8, labs and Learn",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

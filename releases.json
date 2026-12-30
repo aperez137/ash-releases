@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.574",
-      "tag": "v1.0.574",
+      "version": "1.0.575",
+      "tag": "v1.0.575",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Collector time badges, Ask ASH round 4, speed round 8, labs and Learn",
+      "notes": "Device lifecycle, config compare, Dashboard Today strip, Ask ASH round 5, multi-site",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

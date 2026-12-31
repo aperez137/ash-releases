@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.579",
-      "tag": "v1.0.579",
+      "version": "1.0.580",
+      "tag": "v1.0.580",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Menu legibility, Ask ASH how-to + data age, freshness, duplicates",
+      "notes": "Help catalogue, labs scroll fixes, dashboard polish",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

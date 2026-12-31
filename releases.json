@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.577",
-      "tag": "v1.0.577",
+      "version": "1.0.578",
+      "tag": "v1.0.578",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Stack split, network simulators, editable tab names, data stamps, Ask ASH safety",
+      "notes": "Ask ASH how-to fix + Field Hub visual port",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

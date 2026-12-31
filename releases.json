@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.590",
-      "tag": "v1.0.590",
+      "version": "1.0.591",
+      "tag": "v1.0.591",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Ask ASH opens reports, rogue-AP routing, five new answers",
+      "notes": "Real collection time on more sources, report list folds",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

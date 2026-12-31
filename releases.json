@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.589",
-      "tag": "v1.0.589",
+      "version": "1.0.590",
+      "tag": "v1.0.590",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Reports usability, switches inventory fix, truthful attention, CPU/memory chapter",
+      "notes": "Ask ASH opens reports, rogue-AP routing, five new answers",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

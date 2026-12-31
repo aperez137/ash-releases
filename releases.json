@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.582",
-      "tag": "v1.0.582",
+      "version": "1.0.583",
+      "tag": "v1.0.583",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Hotfix: shared links and sign-in full width; menu icons",
+      "notes": "Share snapshots, Reports redesign, Ask ASH freshness, space, Learn, duplicates",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

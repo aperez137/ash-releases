@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.591",
-      "tag": "v1.0.591",
+      "version": "1.0.592",
+      "tag": "v1.0.592",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Real collection time on more sources, report list folds",
+      "notes": "Manager-grade reports, vertical flow, Ask ASH round 13, Learn fixes",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.584",
-      "tag": "v1.0.584",
+      "version": "1.0.585",
+      "tag": "v1.0.585",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Reports generator and share policy, Ask ASH port state, warm-up, labs split, space",
+      "notes": "Reports hub repair, report templates replacing playbooks, Devices down list, Device resources panel, sticky tables, Ask ASH, lunar NTN lesson",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

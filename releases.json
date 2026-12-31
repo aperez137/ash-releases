@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.578",
-      "tag": "v1.0.578",
+      "version": "1.0.579",
+      "tag": "v1.0.579",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Ask ASH how-to fix + Field Hub visual port",
+      "notes": "Menu legibility, Ask ASH how-to + data age, freshness, duplicates",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

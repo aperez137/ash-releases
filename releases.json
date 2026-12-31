@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.581",
-      "tag": "v1.0.581",
+      "version": "1.0.582",
+      "tag": "v1.0.582",
       "date": "2026-12-30",
       "min_from": "1.0.72",
-      "notes": "Hotfix: frontend lib helpers were not tracked",
+      "notes": "Hotfix: shared links and sign-in full width; menu icons",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

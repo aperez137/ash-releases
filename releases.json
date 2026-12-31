@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.586",
-      "tag": "v1.0.586",
+      "version": "1.0.587",
+      "tag": "v1.0.587",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Device type edit, naming standard audit, panel Markdown export, Traffic and Uplinks, Monitoring audit, Ask ASH round 6",
+      "notes": "Naming standard view, MAC history search in Ask ASH, Academy button relevance, audit cache, quiet data-age stamp",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

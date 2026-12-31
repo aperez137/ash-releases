@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.588",
-      "tag": "v1.0.588",
+      "version": "1.0.589",
+      "tag": "v1.0.589",
       "date": "2026-12-31",
       "min_from": "1.0.72",
-      "notes": "Ask ASH trends, reports overhaul, data-quality audit, Learn/labs",
+      "notes": "Reports usability, switches inventory fix, truthful attention, CPU/memory chapter",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.594",
-      "tag": "v1.0.594",
+      "version": "1.0.595",
+      "tag": "v1.0.595",
       "date": "2027-01-01",
       "min_from": "1.0.72",
-      "notes": "Reports menu, Dell stacks, Ask ASH identity answers",
+      "notes": "Ask ASH: routing, PoE, who answered and timings",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]

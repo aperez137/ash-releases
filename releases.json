@@ -2,11 +2,11 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "1.0.595",
-      "tag": "v1.0.595",
-      "date": "2027-01-01",
+      "version": "1.0.596",
+      "tag": "v1.0.596",
+      "date": "2027-01-02",
       "min_from": "1.0.72",
-      "notes": "Ask ASH: routing, PoE, who answered and timings",
+      "notes": "Ask ASH speed and routing, reports polish, Fortinet SD-WAN lab",
       "manual_steps": [
         "Read the release notes of this version before installing."
       ]
